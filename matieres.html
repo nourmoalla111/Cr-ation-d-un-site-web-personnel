@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes matières</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .intro { border-left: 6px solid var(--jaune); }
+    .intro p { margin: 0; }
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-bottom: 25px; }
+    .bloc {
+      background: white; padding: 24px; border-radius: 12px;
+      border-top: 5px solid var(--bleu-clair);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08); transition: 0.25s;
+    }
+    .bloc:hover { transform: translateY(-5px); box-shadow: 0 10px 22px rgba(0,0,0,0.16); border-top-color: var(--jaune); }
+    .bloc h3 { margin: 0 0 6px; display: flex; align-items: center; gap: 10px; }
+    .bloc .ico {
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0; width: 38px; height: 38px; border-radius: 10px;
+      background: #eaf1fb; font-size: 1.2rem;
+    }
+    .bloc .desc { margin: 0 0 14px; color: #555; font-size: 0.92rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #eaf1fb; color: var(--bleu); border: 1px solid #cfdcf0;
+      padding: 5px 13px; border-radius: 20px; font-size: 0.88rem; font-weight: 600;
+    }
+    .bloc:hover .tag { background: #fff6dd; border-color: #f2d98a; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mes matières</h1>
+    <p>Langages · IDE · Frameworks · SGBD · Business Intelligence · ERP · Gestion de projets</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="competences.html">Compétences</a>
+    <a href="stages.html">Stages</a>
+    <a href="evenements.html">Événements</a>
+    <a class="active" href="matieres.html">Matières</a>
+    <a href="passions.html">Passions</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <a href="temoignage.html">Témoignage</a>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <p>Les matières et technologies étudiées au cours de ma <strong>Licence en Informatique de Gestion, parcours Business Intelligence</strong>.</p>
+    </section>
+
+    <div class="grille">
+
+      <div class="bloc">
+        <h3><span class="ico"></span> Langages de programmation</h3>
+        <p class="desc">Programmation, scripts et développement web.</p>
+        <div class="tags">
+          <span class="tag">C</span><span class="tag">C#</span><span class="tag">Python</span><span class="tag">PHP</span>
+          <span class="tag">Dart</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> Environnements de développement</h3>
+        <p class="desc">IDE et outils d'administration.</p>
+        <div class="tags">
+          <span class="tag">Visual Studio</span><span class="tag">Visual Studio Code</span>
+          <span class="tag">Android Studio</span><span class="tag">SQL Server Management Studio (SSMS)</span>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> Frameworks et technologies</h3>
+        <p class="desc">Applications mobiles, web et intégration de données.</p>
+        <div class="tags">
+          <span class="tag">Flutter</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">SSIS (ETL)</span>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> SGBD</h3>
+        <p class="desc">Systèmes de gestion de bases de données.</p>
+        <div class="tags">
+          <span class="tag">Microsoft SQL Server</span><span class="tag">MySQL</span><span class="tag">Firebase / Cloud Firestore</span>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> Business Intelligence et Data</h3>
+        <p class="desc">Entrepôts de données, ETL et reporting.</p>
+        <div class="tags">
+          <span class="tag">ETL</span><span class="tag">Data Warehouse</span>
+          <span class="tag">Power BI</span><span class="tag">Modélisation dimensionnelle</span>
+        </div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> ERP</h3>
+        <p class="desc">Progiciels de gestion intégrés.</p>
+        <div class="tags"><span class="tag">Odoo</span></div>
+      </div>
+
+      <div class="bloc">
+        <h3><span class="ico"></span> Méthodes et gestion de projets</h3>
+        <p class="desc">Organisation et conception.</p>
+        <div class="tags">
+          <span class="tag">Méthode Agile</span><span class="tag">Scrum</span><span class="tag">Modélisation UML</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Mon site personnel</p>
+  </footer>
+</body>
+</html>

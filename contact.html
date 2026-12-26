@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contactez-moi</h1>
+    <p>Une question ? Écrivez-moi un message</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="competences.html">Compétences</a>
+    <a href="stages.html">Stages</a>
+    <a href="evenements.html">Événements</a>
+    <a href="matieres.html">Matières</a>
+    <a href="passions.html">Passions</a>
+    <a href="quiz.html">Quiz</a>
+    <a class="active" href="contact.html">Contact</a>
+    <a href="temoignage.html">Témoignage</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Envoyer un email</h2>
+
+      <form action="mailto:moalla.nour@iit.ens.tn" method="post" enctype="text/plain">
+        <p>
+          <label for="nom">Nom :</label><br>
+          <input type="text" id="nom" name="nom" required>
+        </p>
+
+        <p>
+          <label for="email">Votre email :</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="sujet">Sujet :</label><br>
+          <select id="sujet" name="sujet">
+            <option>Question générale</option>
+            <option>Proposition de stage</option>
+            <option>Collaboration sur un projet</option>
+            <option>Autre</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Message :</label><br>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </p>
+
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Effacer">
+      </form>
+    </section>
+
+    <aside>
+      <h2>Autres moyens de me joindre</h2>
+      <ul>
+        <li>Email : <a href="mailto:moalla.nour@iit.ens.tn">moalla.nour@iit.ens.tn</a></li>
+        <li>Ville : Sfax, Tunisie</li>
+        <li><a href="https://www.linkedin.com/" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Mon site personnel</p>
+  </footer>
+</body>
+</html>

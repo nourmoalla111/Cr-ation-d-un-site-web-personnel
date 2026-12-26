@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nour - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Quiz JavaScript</h1>
+    <p>Teste tes connaissances</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="competences.html">Compétences</a>
+    <a href="stages.html">Stages</a>
+    <a href="evenements.html">Événements</a>
+    <a href="matieres.html">Matières</a>
+    <a href="passions.html">Passions</a>
+    <a class="active" href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <a href="temoignage.html">Témoignage</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>12 questions</h2>
+      <p>Choisis une seule réponse par question, puis clique sur <strong>Valider</strong>.</p>
+
+      <form name="formQuiz">
+        <div class="question">
+          <p>1. Quelle balise permet d'insérer du JavaScript ?</p>
+          <input type="radio" name="q1" id="q1r0">
+          <label for="q1r0">&lt;js&gt;</label><br>
+          <input type="radio" name="q1" id="q1r1">
+          <label for="q1r1">&lt;script&gt;</label><br>
+          <input type="radio" name="q1" id="q1r2">
+          <label for="q1r2">&lt;code&gt;</label><br>
+        </div>
+        <div class="question">
+          <p>2. Quelle méthode affiche un message dans une fenêtre ?</p>
+          <input type="radio" name="q2" id="q2r0">
+          <label for="q2r0">alert()</label><br>
+          <input type="radio" name="q2" id="q2r1">
+          <label for="q2r1">write()</label><br>
+          <input type="radio" name="q2" id="q2r2">
+          <label for="q2r2">open()</label><br>
+        </div>
+        <div class="question">
+          <p>3. Que permet la méthode prompt() ?</p>
+          <input type="radio" name="q3" id="q3r0">
+          <label for="q3r0">Imprimer la page</label><br>
+          <input type="radio" name="q3" id="q3r1">
+          <label for="q3r1">Fermer la fenêtre</label><br>
+          <input type="radio" name="q3" id="q3r2">
+          <label for="q3r2">Saisir une valeur</label><br>
+        </div>
+        <div class="question">
+          <p>4. Quel mot clé permet de déclarer une variable ?</p>
+          <input type="radio" name="q4" id="q4r0">
+          <label for="q4r0">int</label><br>
+          <input type="radio" name="q4" id="q4r1">
+          <label for="q4r1">var</label><br>
+          <input type="radio" name="q4" id="q4r2">
+          <label for="q4r2">dim</label><br>
+        </div>
+        <div class="question">
+          <p>5. Que retourne typeof "Nour" ?</p>
+          <input type="radio" name="q5" id="q5r0">
+          <label for="q5r0">string</label><br>
+          <input type="radio" name="q5" id="q5r1">
+          <label for="q5r1">text</label><br>
+          <input type="radio" name="q5" id="q5r2">
+          <label for="q5r2">char</label><br>
+        </div>
+        <div class="question">
+          <p>6. Quelle est la valeur d'une variable non initialisée ?</p>
+          <input type="radio" name="q6" id="q6r0">
+          <label for="q6r0">0</label><br>
+          <input type="radio" name="q6" id="q6r1">
+          <label for="q6r1">null</label><br>
+          <input type="radio" name="q6" id="q6r2">
+          <label for="q6r2">undefined</label><br>
+        </div>
+        <div class="question">
+          <p>7. Quel est l'indice du premier élément d'un tableau ?</p>
+          <input type="radio" name="q7" id="q7r0">
+          <label for="q7r0">1</label><br>
+          <input type="radio" name="q7" id="q7r1">
+          <label for="q7r1">0</label><br>
+          <input type="radio" name="q7" id="q7r2">
+          <label for="q7r2">-1</label><br>
+        </div>
+        <div class="question">
+          <p>8. Que donne "12" + "3" ?</p>
+          <input type="radio" name="q8" id="q8r0">
+          <label for="q8r0">123</label><br>
+          <input type="radio" name="q8" id="q8r1">
+          <label for="q8r1">15</label><br>
+          <input type="radio" name="q8" id="q8r2">
+          <label for="q8r2">Une erreur</label><br>
+        </div>
+        <div class="question">
+          <p>9. Quelle fonction convertit une chaîne en nombre entier ?</p>
+          <input type="radio" name="q9" id="q9r0">
+          <label for="q9r0">toString()</label><br>
+          <input type="radio" name="q9" id="q9r1">
+          <label for="q9r1">isNaN()</label><br>
+          <input type="radio" name="q9" id="q9r2">
+          <label for="q9r2">parseInt()</label><br>
+        </div>
+        <div class="question">
+          <p>10. Quel événement se produit lors d'un clic ?</p>
+          <input type="radio" name="q10" id="q10r0">
+          <label for="q10r0">onload</label><br>
+          <input type="radio" name="q10" id="q10r1">
+          <label for="q10r1">onclick</label><br>
+          <input type="radio" name="q10" id="q10r2">
+          <label for="q10r2">onchange</label><br>
+        </div>
+        <div class="question">
+          <p>11. Que compare l'opérateur === ?</p>
+          <input type="radio" name="q11" id="q11r0">
+          <label for="q11r0">La valeur seulement</label><br>
+          <input type="radio" name="q11" id="q11r1">
+          <label for="q11r1">Le type seulement</label><br>
+          <input type="radio" name="q11" id="q11r2">
+          <label for="q11r2">La valeur et le type</label><br>
+        </div>
+        <div class="question">
+          <p>12. Que fait la méthode push() sur un tableau ?</p>
+          <input type="radio" name="q12" id="q12r0">
+          <label for="q12r0">Ajoute un élément à la fin</label><br>
+          <input type="radio" name="q12" id="q12r1">
+          <label for="q12r1">Supprime le dernier élément</label><br>
+          <input type="radio" name="q12" id="q12r2">
+          <label for="q12r2">Trie le tableau</label><br>
+        </div>
+
+        <input type="button" value="Valider" onclick="corriger(formQuiz)">
+        <input type="reset" value="Recommencer">
+
+        <div id="resultat">
+          <p>
+            <label for="note">Votre note :</label>
+            <input type="text" name="note" id="note" readonly>
+          </p>
+          <p><label for="correction">Réponses correctes :</label></p>
+          <textarea name="correction" id="correction" rows="26" readonly></textarea>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Mon site personnel</p>
+  </footer>
+
+</body>
+</html>
